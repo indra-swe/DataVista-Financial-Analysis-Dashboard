@@ -6,9 +6,11 @@ An interactive Power BI report for exploring banking-style transaction activity 
 **Data included:** 50,069 transaction records and 5,000 customer records  
 **Report pages:** Overview Analysis and Transactions
 
-[Open the Power BI report](dashboard/Financial_Analysis_Dashboard.pbix) · [Transaction dataset](data/finance_transactions.csv) · [Customer dataset](data/customers.csv)
+<img width="1302" height="731" alt="Overview_Analysis" src="https://github.com/user-attachments/assets/22f265b4-6470-4e5e-8e35-dad7ae4053fa" />
+<img width="1302" height="731" alt="Transactions" src="https://github.com/user-attachments/assets/df358681-988f-47e7-9ff0-2250df312029" />
 
 ## What the dashboard covers
+[Open the Power BI report](dashboard/Financial_Analysis_Dashboard.pbix) · [Transaction dataset](data/finance_transactions.csv) · [Customer dataset](data/customers.csv)
 
 ### 1. Overview Analysis
 
@@ -62,8 +64,6 @@ The transaction dates run from **1 January 2023 to 30 April 2026**. The source d
 
 All customer IDs referenced by the transaction file are present in the customer file. The transaction data references 3,983 distinct customers.
 
-Column-level descriptions are in [the data dictionary](docs/DATA_DICTIONARY.md). The data checks and caveats are in [the project review](docs/PROJECT_REVIEW.md).
-
 ## Open and refresh the report
 
 1. Download or clone this repository.
@@ -81,24 +81,15 @@ DataVista-Financial-Analysis-Dashboard/
 ├── README.md
 ├── dashboard/
 │   └── Financial_Analysis_Dashboard.pbix
+│   └── Financial_Analysis_Dashboard.pdf
 ├── data/
 │   ├── finance_transactions.csv
 │   └── customers.csv
-└── docs/
-    ├── DATA_DICTIONARY.md
-    ├── PROJECT_REVIEW.md
-    └── CV_AND_PORTFOLIO.md
+└── images/
+    ├── DataVista_Logo.png
+    ├── Overview_Analysis.png
+    └── Transactions.png
 ```
-
-## Data quality and interpretation notes
-
-The supplied files are included as received. Profiling identified duplicate transaction IDs, missing fee values, mixed-case currency codes and inconsistent channel labels. These issues are documented rather than silently changed. Review [Project Review](docs/PROJECT_REVIEW.md) before using the figures for business decisions.
-
-The currency field contains `INR`, `inr` and `inR`. These appear to be case variants of the same code, but should be normalized before grouping by currency. No exchange-rate conversion is included. The 2026 transaction period ends on 30 April, so 2026 is a partial year and should not be compared with full prior years without aligning the date window.
-
-### Privacy before public sharing
-
-The customer file contains name fields, dates of birth, city/state, occupation and annual-income values. Publish the customer CSV and PBIX publicly only after confirming that the records are synthetic or properly anonymized and that you have permission to redistribute them. If the data describe real people, keep the repository private or remove/anonymize personal fields and rebuild the report against the sanitized file before making the repository public.
 
 ## Skills demonstrated
 
@@ -114,6 +105,3 @@ The customer file contains name fields, dates of birth, city/state, occupation a
 - [Power BI report](dashboard/Financial_Analysis_Dashboard.pbix)
 - [Transaction data](data/finance_transactions.csv)
 - [Customer data](data/customers.csv)
-- [Data dictionary](docs/DATA_DICTIONARY.md)
-- [Project review and data-quality findings](docs/PROJECT_REVIEW.md)
-- [CV and portfolio wording](docs/CV_AND_PORTFOLIO.md)
