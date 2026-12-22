@@ -1,0 +1,13 @@
+# Power BI temporary and backup files
+*.pbix.tmp
+*.pbit
+~$*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
