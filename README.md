@@ -10,7 +10,7 @@ An interactive Power BI report for exploring banking-style transaction activity 
 <img width="1302" height="731" alt="Transactions" src="https://github.com/user-attachments/assets/df358681-988f-47e7-9ff0-2250df312029" />
 
 ## What the dashboard covers
-[Open the Power BI report](dashboard/Financial_Analysis_Dashboard.pbix) · [Transaction dataset](data/finance_transactions.csv) · [Customer dataset](data/customers.csv)
+[Open the Power BI report](dashboard/Financial_Analysis_Dashboard.pdf) · [Transaction dataset](data/finance_transactions.csv) · [Customer dataset](data/customers.csv)
 
 ### 1. Overview Analysis
 
